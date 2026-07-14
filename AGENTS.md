@@ -68,4 +68,3 @@ Before marking a task complete:
 - inspect `git status --short`;
 - confirm that only task-scoped files changed;
 - include the commands and results in the final handoff report.
-
